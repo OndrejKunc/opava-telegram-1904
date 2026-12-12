@@ -50,6 +50,8 @@ These include inflected forms and spelling variants. The input lists were select
 | Tatra-Füred | T | A | T | RA | F | ÜR | ED |
 | Tátraháza | T | A | T | RA | H | Á | ZA |
 
+These counts describe the original candidate lists. The [12 December spelling test](UPDATE.md#which-resort) adds a shorter period spelling of *Tátra-Lomnic* outside that grid and checks how the treatment of accents affects *Tátraháza*.
+
 ## 4. Change the shared code numbers
 
 [check_shared.py](src/check_shared.py) tests how many assignments of the shared numbers remain compatible if their identities between the two messages are permuted. It preserves repetitions inside each message. This tests a different property from changing the words.
@@ -66,6 +68,8 @@ For the first row five values occupy five of eight positions. The other three ar
 ## 5. Try to complete the request
 
 [verify_request.py](src/verify_request.py) constructs example completions using the same assignments for the first 49 numerical positions. The extra words, dates and times in that script are illustrative. The three unused groups admit, among other possibilities, *um sofortigen Bericht* and *um unauffällige Überwachung*. Neither is evidence of what the police did.
+
+The [follow-up analysis](UPDATE.md) revisits the illustrative *mit seinen fünf* in that script. It also checks the ending with a different opening, a possible signature and a constraint from the order of the German words in 1915.
 
 The proposed eight companions come from a rise of 14 in guest numbers for one additional party, less one prince and five children. The train and hotel parties could differ. Several alternative numbers and nouns fit the telegram.
 

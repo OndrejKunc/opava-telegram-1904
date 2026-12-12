@@ -21,6 +21,13 @@ TESTS = [
      ["1915 prefix fits 17 366 values ['de']", "['kider', 'kinder']", "Including von 30"]),
     ("verify_request", [], ["ersuche um sofortigen bericht compatible: True",
                             "ersuche um unauffällige überwachung compatible: True"]),
+    ("consistency", [], ["with 522=von: 4 fits, all mit|fünf|seiner",
+                         "distinct: True mit seinen fünf kindern 0",
+                         "um|bericht|thun", "um|vorsorge|thun"]),
+    ("word_order", [], ["Last group before second und: 779", "discard 607",
+                        "If 607=en: gleichentags reisen 1648 ['überwachen']"]),
+    ("numbering", [], ["384000 coefficient triples; 0 cyclic fits",
+                       "Lexicographic leading digit, letters / all: [] []"]),
     ("predict", ["data/comparison.txt"], ["occupied slots 6 of 28"]),
 ]
 

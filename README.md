@@ -8,6 +8,14 @@ The evidence points to **Crown Prince Friedrich August of Saxony travelling with
 
 [Original telegrams, pp. 51–54](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=51) · [Annotated transcription](data/reading.tsv) · [Sources](SOURCES.md) · [Tests and counterexamples](RESULTS.md)
 
+## Research update — 12 December 2026
+
+**“With five of his children”** fits the gap before *und*. The German phrase *mit fünf seiner Kinder* explains why the family word appears to end in R. The three groups before *Kinder* each occur only once, so the wording remains a proposal.
+
+A separate test places the end of *überwachen* (“to watch”) at group `779` in the 1915 comparison. That number is absent in 1904. This rules out the exact verb only if both telegrams encoded it the same way. The police could still have been asked to keep watch.
+
+[Read the evidence, alternative readings and limits of the tests](UPDATE.md). The [annotated reading](data/reading.tsv) still has 30 positions in the main hypothesis, six provisional and 16 open.
+
 ## A clue on the back
 
 The date on the back of the telegram gives us a day to check. On **9 July**, the [Ostrauer Tagblatt, p. 2](https://www.digitalniknihovna.cz/svkos/view/uuid:4d963475-55d2-11e4-9db2-001b63bd97ba) reported that the Saxon crown prince had left Oderberg with his family and entourage at 1:15 that morning, travelling via Ruttka to Schmecks. A [second report on 13 July](https://sbc.org.pl/Content/969395/PDF/MH-IV13294-1904-0084.pdf#page=3) identifies the five children and gives another name for Schmecks, **Tatra-Füred**.
@@ -36,7 +44,7 @@ There is a catch. With the word boundaries used in this test, the title and rout
 
 ## Where the reading breaks down
 
-The same seven groups can spell **Tatra-Füred** or **Tátraháza**. Both places appear in a period guide. The press favours the first. The numbers leave the choice open.
+The press favours **Tatra-Füred**. The seven groups also fit *Tatralomnic* and, with selective accent removal, *Tatraháza*. [The spelling matters](UPDATE.md#which-resort).
 
 A search over five hand-picked word lists left 20 combinations. All included *Sachsen*, *Kinder* and *Ruttka*. The same 20 survived when we removed the 1915 comparison and kept the word positions and *von* fixed. The search tests the proposed interpretation within those limits. It cannot give us a probability that the reconstruction is correct.
 
@@ -63,4 +71,4 @@ python3 verify.py --verbose
 
 ## Research credit
 
-**GPT 6.2 Astra** carried out the source search, proposed readings, wrote the Python tests and explored alternative interpretations. The historical identification remains a working hypothesis. The source links and executable checks allow independent review.
+**GPT-6.2 Astra** carried out the original research, proposed readings and wrote the first tests. **GPT-6.3 Astra** revisited the sources and added the 12 December analysis and checks. The historical identification remains a working hypothesis.
