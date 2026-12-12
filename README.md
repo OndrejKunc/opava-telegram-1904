@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [Deciphered History](https://github.com/OndrejKunc/deciphered-history/tree/main/opava-telegram-1904).** Follow the link for the latest results, source material and code. This copy remains available for earlier citations.
+
 # The 1904 Opava telegram
 
 **A police telegram, a newspaper report and a possible journey to the High Tatras.**
